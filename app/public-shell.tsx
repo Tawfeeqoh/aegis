@@ -21,6 +21,6 @@ export function PublicFooter() {
   return <footer className="public-footer">
     <Link href="/" className="public-brand" aria-label="AEGIS home"><PublicMark/><span>AEGIS</span></Link>
     <span>Built by HACK1.0</span>
-    <nav aria-label="Footer navigation"><Link href="/docs">Documentation</Link><Link href="/app">Workspace</Link><a href="https://github.com/Tawfeeqoh/aegis" target="_blank" rel="noreferrer">GitHub<ArrowUpRight size={13}/></a></nav>
+    <nav aria-label="Footer navigation"><Link href="/docs">Documentation</Link><Link href="/app">Workspace</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><a href="https://github.com/Tawfeeqoh/aegis" target="_blank" rel="noreferrer">GitHub<ArrowUpRight size={13}/></a></nav>
   </footer>;
 }
